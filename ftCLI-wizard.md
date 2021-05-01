@@ -142,3 +142,9 @@ For example, we want to use Text and Bold instead of Regular and Bold as linked 
 In this case there's no need to recalculate the nametable in all fonts. We can always recalculate single fonts:
 
     ftcli wizard recalc-names .\IBM-Plex-Sans\IBMPlexSans-Text.otf -ls 450 700
+
+Use `ftcli print names` to print on screen the name table:
+
+ftcli print names .\IBM-Plex-Sans\IBMPlexSans-Text.otf
+
+![print-names](https://i.postimg.cc/ZYxq8wvY/name-table.png)
