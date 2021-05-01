@@ -115,3 +115,9 @@ usWeightClass values 100 and 200 are not present in our default config.json file
     ftcli wizard edit-csv .\IBM-Plex-Sans
 
 ![edit-csv](https://i.postimg.cc/sfZc1RtG/edit-csv.png)
+
+At this point we can edit the configuration file pressing the 'c' key or try to recalculate the usWeight/WidthClass values to align them to the style names present in the configuration file. In this last case, the program will parse a string and, if family name (column J) and width/weight/slope literals present in the configuration file are found, the corresponding usWeight/Width values will be changed, as well as the italic bit.
+
+Press the 'r' key to try to recalculate values, and choose the desired string to parse when asked (the default string is the file name, but can be choosen a different string: 1_1_2 reads nameIDs 1 and 2 from the Macintosh -plartofmID 1- table, 3_4 will read the Windows -platformID 3- full font name -nameID 4-, cff_1 will read the CFF fontName in the CFF table and so on):
+
+![recalc-csv-gui](https://i.postimg.cc/9FyHdKqr/recalc-csv-gui.png)
