@@ -88,3 +88,19 @@ In case the selected usWeightClass already is already present, the existing valu
 Changes have immediate effect:
 
 ![edited-widths](https://i.postimg.cc/vZTQyXNh/edited-widths.png)
+
+## The data.json file
+
+Given a folder containing one or more fonts, we are going to parse all fonts and writing their values into a csv file:
+
+    ftcli wizard init-csv .\IBM-Plex-Sans
+
+The above command will do the following:
+
+* read usWeightClass and usWidthClass values of the fonts and pair them with the corresponding strings contained in the configuration file;
+* check if bold/italic bits are set or cleared;
+* read the family name from nameID 16, or nameID 1 if 16 isn't present;
+* write the found values, together with the file name, in a file named 'data.csv' stored in the working folder.
+
+
+
