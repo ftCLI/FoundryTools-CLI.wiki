@@ -106,5 +106,12 @@ In case we forgot to create the configuration file, it will be created automatic
 
     ftcli wizard init-csv .\IBM-Plex-Sans -c .\plex.json
 
+This is the content of the freshly created data.csv file:
 
+![data-csv-content](https://i.postimg.cc/XJbPxYMh/data-csv-content.png)
 
+usWeightClass values 100 and 200 are not present in our default config.json file, so the integer values have been used as fallback strings. We can handle this editing the csv file:
+
+    ftcli wizard edit-csv .\IBM-Plex-Sans
+
+![edit-csv](https://i.postimg.cc/sfZc1RtG/edit-csv.png)
