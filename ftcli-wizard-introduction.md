@@ -1,1 +1,0 @@
-The `ftcli wizard` command helps to correctly compile the name table and set proper values for usWidthClass, usWeightClass, bold and italic bits. 
