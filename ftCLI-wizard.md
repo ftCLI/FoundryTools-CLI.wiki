@@ -136,3 +136,7 @@ Now that the csv file contains the desired values, we can write them into the de
 For example, we want to use Text and Bold instead of Regular and Bold as linked styles (-ls / --linked-styles switch):
 
     ftcli wizard recalc-names .\IBM-Plex-Sans -ls 450 700
+
+![recalc-names](https://i.postimg.cc/GmB7Psfz/recalc-names.png)
+
+In this case there's no need to recalculate the nametable in all fonts, we could recalculate only the 
