@@ -5,7 +5,6 @@ used to fix the fonts. Both files can be automatically created and
 eventually edited manually or using the integrated command line editor.
 
 ## The JSON configuration file.
-
 The 'config.json' file contains the desired style names to pair with each
 usWidthClass and usWeightClass values of the family, as well as the italic
 literals:
@@ -90,7 +89,6 @@ Changes have immediate effect:
 ![edited-widths](https://i.postimg.cc/vZTQyXNh/edited-widths.png)
 
 ## The data.json file
-
 Given a folder containing one or more fonts, we are going to parse all fonts and writing their values into a csv file:
 
     ftcli wizard init-csv .\IBM-Plex-Sans
@@ -131,3 +129,10 @@ Alternatively, we can can edit the configuration file to set 100 for Thin and 20
 Also, the style name associated with 450 is 'Book', while IBM used 'Text'. After editing the json file and recalculating it, this is the final result:
 
 ![final-csv](https://i.postimg.cc/pyMbNY3W/final-csv.png)
+
+## Recalculating the name table.
+Now that the csv file contains the desired values, we can write them into the destination fonts using the `ftcli wizard recalc-names` command.
+
+For example, we want to use Text and Bold instead of Regular and Bold as linked styles (-ls / --linked-styles switch):
+
+    ftcli wizard recalc-names .\IBM-Plex-Sans -ls 450 700
