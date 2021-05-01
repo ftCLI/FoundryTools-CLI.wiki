@@ -159,6 +159,7 @@ The short italics literal ('It') will be written in nameIDs 4 and 6, while the s
 
 Other options are:
 
+* -swdt: nameIDs where to use short width literals;
 * -sf / --super-family: to group different width styles (e.g. Normal and Condensed) under the same family;
 * -aui / --alt-uid: by default, namerecord 3 (Unique identifier) is calculated according to the following scheme: 'Version;Vendor code;PostscriptName'. The alternate unique identifier is calculated according to the following scheme: 'Manufacturer: Full Font Name: creation year';
 * -offn, --old-full-font-name: full font name in Microsoft name table is generally a combination of name IDs 1 and 2 or 16 and 17. With this option active, it  will be equal to name ID 6 (PostScriptName);
