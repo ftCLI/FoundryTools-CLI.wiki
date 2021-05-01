@@ -125,3 +125,9 @@ Press the 'r' key to try to recalculate values, and choose the desired string to
 And here's the result: usWeightClass values have been set to 250 for the thin styles and to 275 for the ExtraLight ones:
 
 ![recalculated-csv](https://i.postimg.cc/NG1dpcpq/recalculated-csv.png)
+
+Alternatively, we can can edit the configuration file to set 100 for Thin and 200 for ExtraLight.
+
+Also, the style name associated with 450 is 'Book', while IBM used 'Text'. After editing the json file and recalculating it, this is the final result:
+
+![final-csv](https://i.postimg.cc/pyMbNY3W/final-csv.png)
