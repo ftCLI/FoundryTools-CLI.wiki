@@ -56,3 +56,17 @@ to your needs.
 
 Values contained in the configuration file will be used to fill the data.csv
 file in the next steps.
+
+Let's see an example:
+
+    ftcli wizard init-cfg .\IBM-Plex-Sans
+
+Will create a file named config.json in the IBM-Plex-Sans folder.
+
+The json file can be edited manually via a basic command line editor:
+
+    ftcli wizard edit-cfg .\IBM-Plex-Mono\config.json
+
+This will open the command line editor:
+
+![edit-cfg](https://i.postimg.cc/P5QqfPXf/edit-cfg.png)
