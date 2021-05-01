@@ -121,3 +121,7 @@ At this point we can edit the configuration file pressing the 'c' key or try to 
 Press the 'r' key to try to recalculate values, and choose the desired string to parse when asked (the default string is the file name, but can be choosen a different string: 1_1_2 reads nameIDs 1 and 2 from the Macintosh -plartofmID 1- table, 3_4 will read the Windows -platformID 3- full font name -nameID 4-, cff_1 will read the CFF fontName in the CFF table and so on):
 
 ![recalc-csv-gui](https://i.postimg.cc/9FyHdKqr/recalc-csv-gui.png)
+
+And here's the result: usWeightClass values have been set to 250 for the thin styles and to 275 for the ExtraLight ones:
+
+![recalculated-csv](https://i.postimg.cc/NG1dpcpq/recalculated-csv.png)
