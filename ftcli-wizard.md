@@ -63,10 +63,12 @@ Let's see an example:
 
 Will create a file named config.json in the IBM-Plex-Sans folder.
 
-The json file can be edited manually via a basic command line editor:
+The json file can be edited manually or with the command line editor:
 
     ftcli wizard edit-cfg .\IBM-Plex-Mono\config.json
 
 This will open the command line editor:
 
-![edit-cfg](https://i.postimg.cc/P5QqfPXf/edit-cfg.png)
+![edit-cfg](https://i.postimg.cc/fWfqKsRt/edit-cfg.png)
+
+Available command are listed at the bottom
