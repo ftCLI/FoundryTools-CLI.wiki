@@ -102,5 +102,9 @@ The above command will do the following:
 * read the family name from nameID 16, or nameID 1 if 16 isn't present;
 * write the found values, together with the file name, in a file named 'data.csv' stored in the working folder.
 
+In case we forgot to create the configuration file, it will be created automatically. We can also use a previously built configuration file using the `-c / --config-file` switch:
+
+    ftcli wizard init-csv .\IBM-Plex-Sans -c .\plex.json
+
 
 
