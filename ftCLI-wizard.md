@@ -83,6 +83,8 @@ For example, let's change the usWeightClass associated to the "Book" style form 
 
 ![edit-widths](https://i.postimg.cc/wvCtyZS9/edit-widths.png)
 
-The default values are proposed within square brackets, so just press enter if you don't want to change one or more values.
+The default values are proposed in square brackets, so just press enter if you don't want to change one or more values.
 
+Changes have immediate effect:
 
+![edited-widths](https://i.postimg.cc/vZTQyXNh/edited-widths.png)
