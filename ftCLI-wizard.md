@@ -162,3 +162,9 @@ Other options are:
 * -sf / --super-family: to group different width styles (e.g. Normal and Condensed) under the same family;
 * -aui / --alt-uid: by default, namerecord 3 (Unique identifier) is calculated according to the following scheme: 'Version;Vendor code;PostscriptName'. The alternate unique identifier is calculated according to the following scheme: 'Manufacturer: Full Font Name: creation year';
 * -offn, --old-full-font-name: full font name in Microsoft name table is generally a combination of name IDs 1 and 2 or 16 and 17. With this option active, it  will be equal to name ID 6 (PostScriptName);
+* -ri, --regular-italic: use '-RegularItalic' instead of '-Italic' in name ID 6.
+* -kr, --keep-regular: use '-RegularItalic' instead of '-Italic' in name ID 6 and 'Regular Italic' instead of 'Italic' in name IDs 2 (Mac only), 4, 17 and 18.
+* -cff: fontNames, FullName, FamilyName and Weight values in the 'CFF' table will be recalculated.
+-o, --output-dir: specify the output directory where the output files are to be saved. If output_directory doesn't exist, will be created. If not specified, files are saved to the same folder.
+* --recalc-timestamp / --no-recalc-timestamp: keep the original font 'modified' timestamp (head.modified) or set it to current time. By default, original timestamp is kept.
+* --overwrite / --no-overwrite: overwrite existing output files or save them to a new file (numbers are appended at the end of file name). By default, files are overwritten. By default, files are overwritten.
