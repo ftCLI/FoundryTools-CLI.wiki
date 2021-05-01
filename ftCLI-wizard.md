@@ -145,6 +145,6 @@ In this case there's no need to recalculate the nametable in all fonts. We can a
 
 Use `ftcli print names` to print on screen the name table:
 
-ftcli print names .\IBM-Plex-Sans\IBMPlexSans-Text.otf
+    ftcli print names .\IBM-Plex-Sans\IBMPlexSans-Text.otf
 
 ![print-names](https://i.postimg.cc/ZYxq8wvY/name-table.png)
