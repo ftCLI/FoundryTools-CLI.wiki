@@ -143,8 +143,16 @@ In this case there's no need to recalculate the nametable in all fonts. We can a
 
     ftcli wizard recalc-names .\IBM-Plex-Sans\IBMPlexSans-Text.otf -ls 450 700
 
+If the --no-overwrite or the -o / --output-dir switches are not used, existing files will be overwritten.
+
 Use `ftcli print names` to print on screen the name table:
 
     ftcli print names .\IBM-Plex-Sans\IBMPlexSans-Text.otf
 
 ![print-names](https://i.postimg.cc/ZYxq8wvY/name-table.png)
+
+Let's shorten some names:
+
+    ftcli wizard recalc-names .\IBM-Plex-Sans\IBMPlexSans-TextItalic.otf -sita 4 -sita 6 -swgt 4 -ls 450 700
+
+The short italics literal ('It') will be written in nameIDs 4 and 6, while the short weight literal ('Tx) will be written in nameID 4 only.
