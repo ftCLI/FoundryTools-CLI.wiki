@@ -75,7 +75,7 @@ Available command are listed at the bottom:
 
     1: Edit weights
     2: Edit widths
-    3: Edit italicx
+    3: Edit italics
     r: Reset default values
     x: exit
 
@@ -83,4 +83,6 @@ For example, let's change the usWeightClass associated to the "Book" style form 
 
 ![edit-widths](https://i.postimg.cc/wvCtyZS9/edit-widths.png)
 
-The default values are proposed within square brackets, so just press enter to leave unchanged.
+The default values are proposed within square brackets, so just press enter if you don't want to change one or more values.
+
+
