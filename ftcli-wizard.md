@@ -78,3 +78,9 @@ Available command are listed at the bottom:
     3: Edit italicx
     r: Reset default values
     x: exit
+
+For example, let's change the usWeightClass associated to the "Book" style form 350 (the default value) to 450:
+
+![edit-widths](https://i.postimg.cc/wvCtyZS9/edit-widths.png)
+
+The default values are proposed within square brackets, so just press enter to leave unchanged.
