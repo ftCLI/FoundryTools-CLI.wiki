@@ -71,4 +71,10 @@ This will open the command line editor:
 
 ![edit-cfg](https://i.postimg.cc/fWfqKsRt/edit-cfg.png)
 
-Available command are listed at the bottom
+Available command are listed at the bottom:
+
+    1: Edit weights
+    2: Edit widths
+    3: Edit italicx
+    r: Reset default values
+    x: exit
