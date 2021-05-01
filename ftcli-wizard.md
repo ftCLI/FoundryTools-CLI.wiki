@@ -12,18 +12,30 @@ literals:
 
     {
         "italics": ["It", "Italic"],
-    
+        
         "weights": {
             "250": ["Th", "Thin"],
             "275": ["ExLt", "ExtraLight"],
-            ...
-            "900": ["Blk, "Black"]
+            "300": ["Lt", "Light"],
+            "350": ["Bk", "Book"],
+            "400": ["Rg", "Regular"],
+            "500": ["Md", "Medium"],
+            "600": ["SmBd", "SemiBold"],
+            "700": ["Bd", "Bold"],
+            "800": ["ExBd", "ExtraBold"],
+            "850": ["Hvy", "Heavy"],
+            "900": ["Blk", "Black"]
         },
-    
+            
         "widths": {
             "1": ["Cm", "Compressed"],
             "2": ["ExCn", "ExtraCondensed"],
-            ...
+            "3": ["Cn", "Condensed"],
+            "4": ["Nr", "Narrow"],
+            "5": ["Nor", "Normal"],
+            "6": ["Wd", "Wide"],
+            "7": ["Extd", "Extended"],
+            "8": ["ExExtd", "ExtraExtended"],
             "9": ["Exp", "Expanded"]
         }
     }
