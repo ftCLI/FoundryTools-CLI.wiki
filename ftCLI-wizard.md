@@ -1,6 +1,10 @@
 The `ftcli wizard` command helps to automatically calculate namerecords in the the name table and set proper values for usWidthClass, usWeightClass, bold and italic bits.
 
-The process consists in creating a CSV file that contains, for each file of the family, the desired values: italic bits set or clear (0/1), usWidthClass value and relative long and short style names (e.g. 3, Cn, Condensed), usWeightClass and relative style names (e.g. 300, Lt, Light), the Family name. The values contained in this file will be written, using [FontTools](https://github.com/fonttools/fonttools), to the font tables in the second step.
+The process consists in creating a CSV file that contains, for each file of the family, the desired values: italic bits set or clear (0/1), usWidthClass value and relative long and short style names (e.g. 3, Cn, Condensed), usWeightClass and relative style names (e.g. 300, Lt, Light), the Family name.
+
+The CSV file columns are filled reading the font values and pairing them with the strings contained in a configuration file.
+
+The values contained in this file will be written, using [FontTools](https://github.com/fonttools/fonttools), to the font tables in the second step.
 
 ## The JSON configuration file.
 The 'config.json' file contains the desired style names to pair with each
