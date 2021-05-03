@@ -1,5 +1,5 @@
 ## Adding namerecords
-The `ftcli names` command allows to add and delete namerecords in one or more fonts.
+The `ftcli names` command allows, among the other things, to add and delete namerecords in one or more fonts.
 
 To add a namerecord in both Macintosh and Windows tables:
 
