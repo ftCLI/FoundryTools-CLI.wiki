@@ -28,8 +28,10 @@ Now let's create the CSS:
 
 The above command will create a file named 'fonts.css' in the 'webfonts' folder.
 
-To create the CSS, the script parses all fonts and tries to guess the font-family value reading nameID 16 (or nameID1 as fallback if 16 is not present), while the font-weight is obtained reading the ['OS/2'].usWeightClass value.
+To create the CSS, the script parses all fonts and tries to guess the font-family value reading nameID 16 (or nameID1 as fallback if 16 is not present), while the font-weight is obtained reading the ['OS/2'].usWeightClass value. The script also checks if the fonts have the italic bits set, and in that case the font-style declaration will be 'italic'.
 
 Here's the final CSS:
 
 ![css](https://i.postimg.cc/9Fs4xF5K/css.png)
+
+Note: to avoid unpredictable behaviour, different weight styles must have a unique usWeightClass value.
