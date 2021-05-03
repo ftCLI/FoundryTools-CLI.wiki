@@ -1,8 +1,8 @@
 Starting from the OTF files of IBM Plex Serif, we'll convert them to WOFF/WOFF2 format and create a CSS stylesheet for the use of fonts on the web.
 
-Here's the folder with the OTF files inside:
+Type `ftcli print list .` to give a quick look:
 
-![Folder](https://i.postimg.cc/W32yZv5f/dir.png)
+![print list](https://i.postimg.cc/QN0phWvT/list.png)
 
 Let's create the webfonts in a subfolder named 'webfonts'
 
