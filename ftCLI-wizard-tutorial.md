@@ -90,7 +90,7 @@ Changes have immediate effect:
 
 ![edited-widths](https://i.postimg.cc/vZTQyXNh/edited-widths.png)
 
-## The data.json file
+## The data.csv file
 Given a folder containing one or more fonts, we are going to parse all fonts and writing their values into a csv file:
 
     ftcli wizard init-csv .\IBM-Plex-Sans
