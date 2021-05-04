@@ -168,6 +168,6 @@ Other options are:
 * -ri, --regular-italic: use '-RegularItalic' instead of '-Italic' in name ID 6.
 * -kr, --keep-regular: use '-RegularItalic' instead of '-Italic' in name ID 6 and 'Regular Italic' instead of 'Italic' in name IDs 2 (Mac only), 4, 17 and 18.
 * -cff: fontNames, FullName, FamilyName and Weight values in the 'CFF' table will be recalculated.
--o, --output-dir: specify the output directory where the output files are to be saved. If output_directory doesn't exist, will be created. If not specified, files are saved to the same folder.
+* -o, --output-dir: specify the output directory where the output files are to be saved. If output_directory doesn't exist, will be created. If not specified, files are saved to the same folder.
 * --recalc-timestamp / --no-recalc-timestamp: keep the original font 'modified' timestamp (head.modified) or set it to current time. By default, original timestamp is kept.
 * --overwrite / --no-overwrite: overwrite existing output files or save them to a new file (numbers are appended at the end of file name). By default, files are overwritten. By default, files are overwritten.
